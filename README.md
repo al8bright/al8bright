@@ -10,6 +10,29 @@
 임플란트 제조사에서 SW팀을 이끌며 주문·인사 시스템을 설계하고 운영합니다.<br>
 Python과 TypeScript로 웹 서비스와 데스크톱 도구를 만듭니다.
 
+<img src="https://img.shields.io/badge/React-24262B?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Vue.js-24262B?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js">
+<img src="https://img.shields.io/badge/TypeScript-24262B?style=flat-square&logo=typescript&logoColor=4A9EFF" alt="TypeScript">
+<img src="https://img.shields.io/badge/Next.js-24262B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js">
+<img src="https://img.shields.io/badge/Vite-24262B?style=flat-square&logo=vite&logoColor=A78BFA" alt="Vite">
+<img src="https://img.shields.io/badge/Tailwind_CSS-24262B?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/D3.js-24262B?style=flat-square&logo=d3&logoColor=F9A03C" alt="D3.js">
+<img src="https://img.shields.io/badge/WebRTC-24262B?style=flat-square&logo=webrtc&logoColor=FFFFFF" alt="WebRTC"><br>
+<img src="https://img.shields.io/badge/Python-24262B?style=flat-square&logo=python&logoColor=FFD43B" alt="Python">
+<img src="https://img.shields.io/badge/FastAPI-24262B?style=flat-square&logo=fastapi&logoColor=05C3A7" alt="FastAPI">
+<img src="https://img.shields.io/badge/Flask-24262B?style=flat-square&logo=flask&logoColor=FFFFFF" alt="Flask">
+<img src="https://img.shields.io/badge/Node.js-24262B?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
+<img src="https://img.shields.io/badge/PostgreSQL-24262B?style=flat-square&logo=postgresql&logoColor=6FA3FF" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/MySQL-24262B?style=flat-square&logo=mysql&logoColor=00A6D6" alt="MySQL">
+<img src="https://img.shields.io/badge/Redis-24262B?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis"><br>
+<img src="https://img.shields.io/badge/Google_Cloud-24262B?style=flat-square&logo=googlecloud&logoColor=4285F4" alt="Google Cloud">
+<img src="https://img.shields.io/badge/Gemini-24262B?style=flat-square&logo=googlegemini&logoColor=A68BFF" alt="Gemini">
+<img src="https://img.shields.io/badge/Ubuntu-24262B?style=flat-square&logo=ubuntu&logoColor=E95420" alt="Ubuntu">
+<img src="https://img.shields.io/badge/Proxmox-24262B?style=flat-square&logo=proxmox&logoColor=E57000" alt="Proxmox">
+<img src="https://img.shields.io/badge/Nginx-24262B?style=flat-square&logo=nginx&logoColor=00C853" alt="Nginx">
+<img src="https://img.shields.io/badge/GitHub_Actions-24262B?style=flat-square&logo=githubactions&logoColor=4AA8FF" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/Claude_Code-24262B?style=flat-square&logo=anthropic&logoColor=D97757" alt="Claude Code">
+
 ---
 
 [**btterm**](https://github.com/al8bright/btterm) · SSH / SFTP<br>
