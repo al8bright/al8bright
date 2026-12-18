@@ -48,29 +48,52 @@ def place(s, weight, size, left, top, tracking=0.0):
 
 
 THEMES = {
-    "light": dict(canvas="#ECEEF2", dot="#C5CBD4", frame="#FFFFFF", ink="#15171C",
-                  muted="#6A717D", sel="#0D99FF", red="#F0386B", sticky="#FFC7AE",
-                  sticky_ink="#3A2018", label="#7A818C"),
-    "dark": dict(canvas="#1C1D21", dot="#3A3D44", frame="#2A2C31", ink="#F2F3F5",
-                 muted="#A0A6B0", sel="#3DA9FF", red="#FF5C8A", sticky="#F5B597",
-                 sticky_ink="#3A2018", label="#8C929C"),
+    "light": dict(canvas="#F0EDFF", dot="#C5BDE6", frame="#FFFFFF", ink="#24203C",
+                  sel="#287AEE", red="#E6416C", sticky="#FFE88B", label="#645D83"),
+    "dark": dict(canvas="#201D34", dot="#494268", frame="#312D4D", ink="#FFFAF4",
+                 sel="#54ABFF", red="#EE527F", sticky="#FFDA82", label="#C6BDEB"),
 }
 
 W = 1200
-FX, FY, FW, PAD = 64, 92, 820, 64  # frame origin, width, inner padding
+FX, FY, FW, PAD = 76, 80, 670, 80
 
 NAME = "Ethan"
-LINE1 = "아이디어를 빠르게 동작하는 제품으로 만듭니다."
-LINE2 = "풀스택 웹 개발자. 요구 정의부터 인프라 셋업까지 끝까지 완주합니다."
+
+
+def peach_note(paper):
+    caption, bounds, _ = place("ethan was right", "SemiBold", 26, 0, 224)
+    # The sticker and its shadow move separately when the peach lands.
+    return f"""
+    <g transform="translate(854 67) rotate(6 132 132)">
+      <rect y="9" width="264" height="268" fill="#231533" opacity=".12"/>
+      <rect width="264" height="268" fill="{paper}"/>
+      <path d="M67 -13h132l-5 8 5 9-5 8 5 8H67l5-8-5-8 5-9Z" fill="#FF95AF" opacity=".85" transform="rotate(-10 132 0)"/>
+      <ellipse class="shadow" cx="132" cy="200" rx="65" ry="8" fill="#6A3926" opacity=".18"/>
+      <g class="peach" stroke="#49242F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M130 92Q122 65 138 49" fill="none"/>
+        <path d="M130 82Q144 35 196 51Q180 91 130 82Z" fill="#73D699"/>
+        <path d="M132 83Q147 68 164 64" fill="none" stroke-width="3"/>
+        <path d="M132 86C81 53 39 99 61 150Q77 183 132 200Q190 181 204 150C228 96 182 54 132 86Z" fill="#FF937D"/>
+        <path d="M132 86Q155 100 150 115" fill="none" stroke-width="4"/>
+        <path d="M76 113Q80 98 96 95" stroke="#FFD6AA" stroke-width="9" fill="none"/>
+        <g fill="#FC5D71" stroke="none">
+          <ellipse cx="91" cy="152" rx="13" ry="7"/><ellipse cx="173" cy="152" rx="13" ry="7"/>
+        </g>
+        <path d="M101 132v9M159 133l10 6-10 3" stroke-width="7" fill="none"/>
+        <path d="M120 145q12 20 24 0" fill="none"/>
+      </g>
+      <path d="{caption}" transform="translate({132 - bounds[2] / 2:.1f} 0)" fill="#49242F"/>
+    </g>
+    <path d="M800 92q0 29 25 29-25 0-25 29 0-29-25-29 25 0 25-29Z" fill="#FF7198"/>
+    <path d="M1141 251q0 35 29 35-29 0-29 35 0-35-29-35 29 0 29-35Z" fill="#5CCEA1"/>
+    """.strip()
 
 
 def build(c):
     # frame content, laid out top-down from ink boxes
     name_d, nb, _ = place(NAME, "ExtraBold", 172, FX + PAD, FY + PAD, tracking=-0.035)
-    sub_d, sb, _ = place(LINE1, "SemiBold", 34, FX + PAD, nb[3] + 92)
-    meta_d, mb, _ = place(LINE2, "Regular", 22, FX + PAD, sb[3] + 22)
-    fh = mb[3] + PAD - FY
-    H = round(FY + fh + 64)
+    fh = nb[3] + PAD - FY
+    H = round(FY + fh + 46)
 
     # frame name, as a design tool shows it above the frame
     lab_d, _, _ = text("socialofpeach.com/about", "Medium", 19, FX + 26, FY - 14)
@@ -112,15 +135,6 @@ def build(c):
            f'<rect x="16" y="29" width="{tw+24:.1f}" height="26" rx="13" fill="{c["sel"]}"/>'
            f'<path d="{tag_d}" fill="#fff"/>')
 
-    # sticky note
-    l1, _, _ = text("ethan", "Bold", 40, 30, 82)
-    l2, _, _ = text("was right", "Bold", 40, 30, 130)
-    l3, _, _ = text("블로그 소개 맨 아래에서", "Medium", 18, 30, 196)
-    sticky = (f'<g transform="translate(934 {FY + fh / 2 - 125:.1f}) rotate(3)">'
-              f'<rect width="220" height="230" fill="{c["sticky"]}"/>'
-              f'<path d="{l1}{l2}" fill="{c["sticky_ink"]}"/>'
-              f'<path d="{l3}" fill="{c["sticky_ink"]}" fill-opacity=".62"/></g>')
-
     # one motion moment: cursor flies to the top-left corner, then drags the selection open
     dx0, dy0 = sx0 - sx1, sy0 - sy1
     ease = "cubic-bezier(.3,.7,.3,1)"
@@ -134,12 +148,17 @@ def build(c):
         f"45%,52%{{transform:translate({dx0:.1f}px,{dy0:.1f}px)}}100%{{transform:none}}}}"
         "@keyframes sel{0%,52%{transform:scale(0);opacity:0}53%{opacity:1}100%{transform:none}}"
         "@keyframes fade{from{opacity:0}}"
-        "@media (prefers-reduced-motion:reduce){.cur,.sel,.late,.later{animation:none}}"
+        ".peach,.shadow{transform-origin:132px 200px;animation:hop .85s 2s both}"
+        ".shadow{animation-name:shadow}"
+        "@keyframes hop{15%{transform:scale(1.08,.87)}45%{transform:translateY(-35px) rotate(-10deg)}"
+        "73%{transform:scale(1.06,.92)}88%{transform:translateY(-5px)}}"
+        "@keyframes shadow{45%{transform:scaleX(.65);opacity:.06}}"
+        "@media (prefers-reduced-motion:reduce){.cur,.sel,.late,.later,.peach,.shadow{animation:none}}"
         "</style>")
 
     return "\n".join([
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
-        f'role="img" aria-label="{NAME}. {LINE1}">',
+        f'role="img" aria-label="{NAME} · socialofpeach.com">',
         style,
         f'<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">'
         f'<circle cx="12" cy="12" r="1.3" fill="{c["dot"]}"/></pattern></defs>',
@@ -148,9 +167,7 @@ def build(c):
         icon + f'<path d="{lab_d}" fill="{c["label"]}"/>',
         f'<rect x="{FX}" y="{FY}" width="{FW}" height="{fh:.1f}" fill="{c["frame"]}"/>',
         f'<path d="{name_d}" fill="{c["ink"]}"/>',
-        f'<path d="{sub_d}" fill="{c["ink"]}"/>',
-        f'<path d="{meta_d}" fill="{c["muted"]}"/>',
-        sticky,
+        peach_note(c["sticky"]),
         f'<g class="later">{red}</g>',
         f'<rect class="sel" x="{sx0:.1f}" y="{sy0:.1f}" width="{sx1-sx0:.1f}" height="{sy1-sy0:.1f}" '
         f'fill="none" stroke="{c["sel"]}" stroke-width="2"/>',
