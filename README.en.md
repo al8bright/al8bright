@@ -10,28 +10,9 @@
 I lead the software team at a dental implant manufacturer, where I design and run ordering and HR systems.<br>
 I build web services and desktop tools primarily in Python and TypeScript.
 
-<img src="https://img.shields.io/badge/React-24262B?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/Vue.js-24262B?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js">
-<img src="https://img.shields.io/badge/TypeScript-24262B?style=flat-square&logo=typescript&logoColor=4A9EFF" alt="TypeScript">
-<img src="https://img.shields.io/badge/Next.js-24262B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js">
-<img src="https://img.shields.io/badge/Vite-24262B?style=flat-square&logo=vite&logoColor=A78BFA" alt="Vite">
-<img src="https://img.shields.io/badge/Tailwind_CSS-24262B?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS">
-<img src="https://img.shields.io/badge/D3.js-24262B?style=flat-square&logo=d3&logoColor=F9A03C" alt="D3.js">
-<img src="https://img.shields.io/badge/WebRTC-24262B?style=flat-square&logo=webrtc&logoColor=FFFFFF" alt="WebRTC"><br>
-<img src="https://img.shields.io/badge/Python-24262B?style=flat-square&logo=python&logoColor=FFD43B" alt="Python">
-<img src="https://img.shields.io/badge/FastAPI-24262B?style=flat-square&logo=fastapi&logoColor=05C3A7" alt="FastAPI">
-<img src="https://img.shields.io/badge/Flask-24262B?style=flat-square&logo=flask&logoColor=FFFFFF" alt="Flask">
-<img src="https://img.shields.io/badge/Node.js-24262B?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
-<img src="https://img.shields.io/badge/PostgreSQL-24262B?style=flat-square&logo=postgresql&logoColor=6FA3FF" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/MySQL-24262B?style=flat-square&logo=mysql&logoColor=00A6D6" alt="MySQL">
-<img src="https://img.shields.io/badge/Redis-24262B?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis"><br>
-<img src="https://img.shields.io/badge/Google_Cloud-24262B?style=flat-square&logo=googlecloud&logoColor=4285F4" alt="Google Cloud">
-<img src="https://img.shields.io/badge/Gemini-24262B?style=flat-square&logo=googlegemini&logoColor=A68BFF" alt="Gemini">
-<img src="https://img.shields.io/badge/Ubuntu-24262B?style=flat-square&logo=ubuntu&logoColor=E95420" alt="Ubuntu">
-<img src="https://img.shields.io/badge/Proxmox-24262B?style=flat-square&logo=proxmox&logoColor=E57000" alt="Proxmox">
-<img src="https://img.shields.io/badge/Nginx-24262B?style=flat-square&logo=nginx&logoColor=00C853" alt="Nginx">
-<img src="https://img.shields.io/badge/GitHub_Actions-24262B?style=flat-square&logo=githubactions&logoColor=4AA8FF" alt="GitHub Actions">
-<img src="https://img.shields.io/badge/Claude_Code-24262B?style=flat-square&logo=anthropic&logoColor=D97757" alt="Claude Code">
+![TypeScript][] ![React][] ![Vue.js][] ![Next.js][] ![Vite][] ![Tailwind CSS][] ![D3.js][] ![Tauri][]\
+![Python][] ![FastAPI][] ![Flask][] ![Node.js][] ![PostgreSQL][] ![MySQL][] ![Redis][] ![WebRTC][]\
+![Ubuntu][] ![Proxmox][] ![Nginx][] ![Google Cloud][] ![GitHub Actions][] ![Gemini][] ![Claude Code][] ![Codex][]
 
 ---
 
@@ -69,3 +50,28 @@ I built WebRTC video calls, WebSocket chat, single sign-on and a legal research 
 | 2012 – 2015 | Web agencies, e-commerce startup, IT services | Web Developer |
 
 </details>
+
+[TypeScript]: https://img.shields.io/badge/TypeScript-24262B?style=flat-square&logo=typescript&logoColor=4A9EFF
+[React]: https://img.shields.io/badge/React-24262B?style=flat-square&logo=react&logoColor=61DAFB
+[Vue.js]: https://img.shields.io/badge/Vue.js-24262B?style=flat-square&logo=vuedotjs&logoColor=4FC08D
+[Next.js]: https://img.shields.io/badge/Next.js-24262B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF
+[Vite]: https://img.shields.io/badge/Vite-24262B?style=flat-square&logo=vite&logoColor=A78BFA
+[Tailwind CSS]: https://img.shields.io/badge/Tailwind_CSS-24262B?style=flat-square&logo=tailwindcss&logoColor=38BDF8
+[D3.js]: https://img.shields.io/badge/D3.js-24262B?style=flat-square&logo=d3&logoColor=F9A03C
+[Tauri]: https://img.shields.io/badge/Tauri-24262B?style=flat-square&logo=tauri&logoColor=24C8DB
+[Python]: https://img.shields.io/badge/Python-24262B?style=flat-square&logo=python&logoColor=FFD43B
+[FastAPI]: https://img.shields.io/badge/FastAPI-24262B?style=flat-square&logo=fastapi&logoColor=05C3A7
+[Flask]: https://img.shields.io/badge/Flask-24262B?style=flat-square&logo=flask&logoColor=FFFFFF
+[Node.js]: https://img.shields.io/badge/Node.js-24262B?style=flat-square&logo=nodedotjs&logoColor=5FA04E
+[PostgreSQL]: https://img.shields.io/badge/PostgreSQL-24262B?style=flat-square&logo=postgresql&logoColor=6FA3FF
+[MySQL]: https://img.shields.io/badge/MySQL-24262B?style=flat-square&logo=mysql&logoColor=00A6D6
+[Redis]: https://img.shields.io/badge/Redis-24262B?style=flat-square&logo=redis&logoColor=FF4438
+[WebRTC]: https://img.shields.io/badge/WebRTC-24262B?style=flat-square&logo=webrtc&logoColor=FFFFFF
+[Ubuntu]: https://img.shields.io/badge/Ubuntu-24262B?style=flat-square&logo=ubuntu&logoColor=E95420
+[Proxmox]: https://img.shields.io/badge/Proxmox-24262B?style=flat-square&logo=proxmox&logoColor=E57000
+[Nginx]: https://img.shields.io/badge/Nginx-24262B?style=flat-square&logo=nginx&logoColor=00C853
+[Google Cloud]: https://img.shields.io/badge/Google_Cloud-24262B?style=flat-square&logo=googlecloud&logoColor=4285F4
+[GitHub Actions]: https://img.shields.io/badge/GitHub_Actions-24262B?style=flat-square&logo=githubactions&logoColor=4AA8FF
+[Gemini]: https://img.shields.io/badge/Gemini-24262B?style=flat-square&logo=googlegemini&logoColor=A68BFF
+[Claude Code]: https://img.shields.io/badge/Claude_Code-24262B?style=flat-square&logo=anthropic&logoColor=D97757
+[Codex]: assets/codex.svg
