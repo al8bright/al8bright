@@ -1,73 +1,54 @@
-<p align="right"><b>한국어</b> · <a href="https://github.com/al8bright/al8bright/blob/main/README.en.md">English</a></p>
+<p align="right"><b>한국어</b> · <a href="https://github.com/al8bright/al8bright/blob/main/README.en.md" lang="en">English</a></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Ethan. 아이디어를 빠르게 동작하는 제품으로 만듭니다." width="100%">
-</picture>
+# Ethan · 풀스택 개발자
 
-요구사항을 화면으로, 화면을 동작하는 시스템으로 옮기는 일을 합니다.
-공공기관 시스템과 중견기업 ERP 연동, 스타트업 제품을 거쳐 지금은 임플란트 제조 기업에서 사내 핵심 시스템을 직접 설계하고 개발하고 운영합니다.
+임플란트 제조사에서 SW팀을 이끌며 주문·인사 시스템의 설계부터 개발과 운영까지 맡고 있습니다.
+퇴근 후에는 대구 여행 웹진을 만들고, 가족 농장의 복숭아 직거래몰에서 주문 화면을 다듬습니다.
 
-[블로그](https://socialofpeach.com) · [소개](https://socialofpeach.com/about)
+[개발 블로그](https://socialofpeach.com/) · [소개](https://socialofpeach.com/about) · [모션 실험실](https://socialofpeach.com/lab/motions)
 
-### 일하는 방식
+## 초안 29편, 공개 글 0편
 
-- **화면부터 만듭니다.** 아이디어 단계의 요구사항을 먼저 화면으로 띄워 놓고, 직접 만져 보며 결정합니다.
-- **혼자서도 끝까지 갑니다.** LLM과 AI 자동화 도구를 일찍 들여와 여러 서비스를 설계부터 인프라 셋업까지 혼자 완주했습니다.
-- **회사의 코어를 직접 짓습니다.** 주문 · 인사 · 보안 · AI 시스템을 직접 구축해 인프라 비용을 줄이고 보안을 강화했습니다.
+[**Taste of Daegu**](https://tasteofdaegu.com/) 첫 버전에는 추천 기능도, 알림도, 고객센터도 있었습니다. 그런데 여행자가 읽을 수 있는 글은 한 편도 없었습니다.
 
-### 스택
+두 번째 버전에서 가장 먼저 만든 건 **한국어로 글을 쓰는 화면**이었습니다. 2주 뒤 웹진을 열었고, 첫날 특집 16편을 한국어·영어·일본어·중국어 번체로 공개했습니다.
 
-**화면**<br>
-<img src="https://img.shields.io/badge/React-24262B?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/Vue.js-24262B?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js">
-<img src="https://img.shields.io/badge/TypeScript-24262B?style=flat-square&logo=typescript&logoColor=4A9EFF" alt="TypeScript">
-<img src="https://img.shields.io/badge/Next.js-24262B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js">
-<img src="https://img.shields.io/badge/Vite-24262B?style=flat-square&logo=vite&logoColor=A78BFA" alt="Vite">
-<img src="https://img.shields.io/badge/Tailwind_CSS-24262B?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS">
-<img src="https://img.shields.io/badge/D3.js-24262B?style=flat-square&logo=d3&logoColor=F9A03C" alt="D3.js">
-<img src="https://img.shields.io/badge/WebRTC-24262B?style=flat-square&logo=webrtc&logoColor=FFFFFF" alt="WebRTC">
+[Next.js · FastAPI · PostgreSQL로 대구 여행 웹진을 다시 만든 과정](https://socialofpeach.com/posts/taste-of-daegu-from-idea-to-launch)
 
-**서버**<br>
-<img src="https://img.shields.io/badge/Python-24262B?style=flat-square&logo=python&logoColor=FFD43B" alt="Python">
-<img src="https://img.shields.io/badge/FastAPI-24262B?style=flat-square&logo=fastapi&logoColor=05C3A7" alt="FastAPI">
-<img src="https://img.shields.io/badge/Flask-24262B?style=flat-square&logo=flask&logoColor=FFFFFF" alt="Flask">
-<img src="https://img.shields.io/badge/Node.js-24262B?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
+## 직접 써 볼 수 있는 프로젝트
 
-**데이터**<br>
-<img src="https://img.shields.io/badge/PostgreSQL-24262B?style=flat-square&logo=postgresql&logoColor=6FA3FF" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/MySQL-24262B?style=flat-square&logo=mysql&logoColor=00A6D6" alt="MySQL">
-<img src="https://img.shields.io/badge/Redis-24262B?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis">
+- [**소셜 오브 복숭아 실험실**](https://socialofpeach.com/lab)에서 모션과 레이아웃을 눈으로 비교하고, 마음에 드는 예시의 이름과 설명을 AI 프롬프트로 복사할 수 있습니다.
+- [**flask-starter**](https://github.com/al8bright/flask-starter)는 로그인과 관리 화면을 갖춘 Flask·PostgreSQL 템플릿입니다. 이 템플릿으로 만든 [관리자 데모](https://flask.socialofpeach.com/demo)에서 로그인 없이 공지를 쓰고 상단에 고정해 볼 수 있습니다.
 
-**AI · 인프라**<br>
-<img src="https://img.shields.io/badge/Google_Cloud-24262B?style=flat-square&logo=googlecloud&logoColor=4285F4" alt="Google Cloud">
-<img src="https://img.shields.io/badge/Gemini-24262B?style=flat-square&logo=googlegemini&logoColor=A68BFF" alt="Gemini">
-<img src="https://img.shields.io/badge/Ubuntu-24262B?style=flat-square&logo=ubuntu&logoColor=E95420" alt="Ubuntu">
-<img src="https://img.shields.io/badge/Proxmox-24262B?style=flat-square&logo=proxmox&logoColor=E57000" alt="Proxmox">
-<img src="https://img.shields.io/badge/Nginx-24262B?style=flat-square&logo=nginx&logoColor=00C853" alt="Nginx">
-<img src="https://img.shields.io/badge/GitHub_Actions-24262B?style=flat-square&logo=githubactions&logoColor=4AA8FF" alt="GitHub Actions">
-<img src="https://img.shields.io/badge/Claude_Code-24262B?style=flat-square&logo=anthropic&logoColor=D97757" alt="Claude Code">
+## AI가 같은 결론을 내리면
 
-### 회사에서 만든 것
+[**hermes-slack**](https://github.com/al8bright/hermes-slack)에 Hermes Agent로 구성한 AI 에이전트 10명의 역할과 Slack 연동 방법을 공개했습니다.
 
-| 프로젝트 | 내용 |
-|---|---|
-| **조직도 시각화** | 복잡한 인사 구조를 한눈에 보는 인터랙티브 시각화 서비스 |
-| **화상회의 · 사내 채팅** | WebRTC · WebSockets 모듈을 직접 구현해 외부 솔루션 의존을 없앤 실시간 커뮤니케이션 |
-| **AI 법률 도우미** | Gemini · Vertex AI 기반, 판례와 법률 데이터를 근거로 답하는 실시간 질의응답(RAG) |
-| **SSO 통합 인증** | 사내 여러 웹 서비스를 하나로 묶는 OAuth2 단일 인증 |
-| **Proxmox 인프라** | 가상화 환경, Nginx Proxy Manager, 서버 이중화와 백업 체계 |
+네 에이전트가 Flask에서 FastAPI로 점진적으로 옮기자고 제안했습니다. 반론을 맡은 Oscar는 네 명 중 누구도 실제 코드나 트래픽을 확인하지 않았다고 지적했습니다. 팀은 [전환을 보류하고 성능부터 비교하기로 했습니다](https://github.com/al8bright/hermes-slack/blob/main/docs/02-kanban-workflow.md#견제가-실제로-작동했다).
 
-### 공개 프로젝트
+Claude, Codex, agy에 제 블로그를 두 번씩 검토해 달라고 했습니다. [여섯 번 모두 나온 지적과 Claude만 발견한 문제](https://socialofpeach.com/posts/claude-codex-agy-site-analysis)를 직접 확인해 기록했습니다.
 
-| 프로젝트 | 내용 |
-|---|---|
-| [**소셜 오브 복숭아**](https://socialofpeach.com) | 개발 경험을 기록하는 개인 블로그. 글 · 태그 · 댓글 · 다크 모드 · SEO까지 직접 구현 |
-| [flask-starter](https://github.com/al8bright/flask-starter) | 명령 한 줄로 로그인 · 관리자 화면 · 공지 · DB 마이그레이션 · CI를 갖춘 Flask + PostgreSQL 프로젝트를 만드는 스타터. [소개 사이트](https://flask.socialofpeach.com) |
-| [hermes-slack](https://github.com/al8bright/hermes-slack) | 역할 · 성향을 나눈 AI 10명이 Kanban으로 협업하고 Slack에서 대화하는 가상 개발팀 |
-| [jamak_converter](https://github.com/al8bright/jamak_converter) | 일본어 애니 · 드라마 영상에서 한국어 자막(SRT · ASS · VTT)을 만드는 데스크톱 앱. 음성 인식과 번역을 내 PC GPU에서 처리하고, 번역은 Claude · Gemini 등 클라우드로도 가능 |
-| [video-converter](https://github.com/al8bright/video-converter) | NVIDIA CUDA · NVENC 하드웨어 가속 영상 변환 데스크톱 앱 |
-| [audio-converter](https://github.com/al8bright/audio-converter) | MP3 비트레이트를 낮춰 용량을 줄이는 데스크톱 앱 |
+## 데스크톱 도구
+
+- [**btterm**](https://github.com/al8bright/btterm) · SSH 클라이언트에서 Bash·Zsh 셸 통합을 켜고 `cd`로 이동하면 SFTP 패널도 같은 폴더를 엽니다.
+- [**jamak_converter**](https://github.com/al8bright/jamak_converter) · 일본어 영상에서 한국어 자막을 만드는 앱을 개발 중입니다. 음성 인식과 번역은 기본적으로 내 PC에서 처리하고, 번역 모델만 바꾸면 저장된 음성 인식 결과를 재사용합니다.
+- [**audio-converter**](https://github.com/al8bright/audio-converter) · MP3·M4A·OGG·FLAC·WAV 일괄 변환 전에 어떤 파일을 변환하고 어떤 파일을 그대로 복사할지 보여 줍니다.
+- [**video-converter**](https://github.com/al8bright/video-converter) · NVIDIA CUDA·NVENC로 H.264 MP4를 만들고, GPU 가속에 실패하면 CPU로 전환합니다.
+- [**utube-downloader**](https://github.com/al8bright/utube-downloader) · YouTube에서 음악을 검색하고 여러 곡을 골라 MP3·FLAC·MP4로 한꺼번에 저장합니다.
+
+## 비공개 프로젝트에서 풀어 본 문제
+
+세 프로젝트 모두 Python과 FastAPI로 서버를 만들고, React와 TypeScript로 화면을 구현했습니다.
+
+- **복숭아 직거래몰**에서 품종마다 수확 시기가 달라 한 주문 안에서도 배송 건별로 출고일을 따로 지정할 수 있게 했습니다.
+- **무인 네 컷 포토부스**에서 연결이 끊기면 사진을 브라우저에 저장하고 다시 연결되면 업로드를 재시도합니다. 손님은 QR 코드로 사진을 엽니다.
+- **AI 업무일지**는 요약문에 원문에 없던 수치가 나오면 해당 항목을 ‘확인 필요’로 옮깁니다.
+
+## 회사에서 만든 시스템
+
+- **사내 협업** · 조직도 시각화, WebRTC 화상회의와 WebSocket 채팅, 여러 서비스에 한 번에 로그인하는 SSO를 구현했습니다.
+- **법률 검색** · Gemini와 Vertex AI로 판례와 법률 자료를 검색해 근거와 함께 답하는 법률 도우미(RAG)를 만들었습니다.
+- **인프라** · Proxmox 가상화 환경에 서버 이중화와 백업 체계를 구축했습니다.
 
 <details>
 <summary><b>경력</b></summary>

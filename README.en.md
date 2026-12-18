@@ -1,73 +1,54 @@
-<p align="right"><a href="https://github.com/al8bright">한국어</a> · <b>English</b></p>
+<p align="right"><a href="https://github.com/al8bright/al8bright/blob/main/README.md" lang="ko">한국어</a> · <b>English</b></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Ethan. Turning ideas into products that work, fast." width="100%">
-</picture>
+# Ethan · Full-stack developer
 
-I turn requirements into screens, and screens into systems that run.
-After building public-sector systems, ERP integrations and startup products, I now design, build and run the core internal systems at a dental implant manufacturer.
+I lead the software team at a dental implant manufacturer, where I design, build and run our ordering and HR systems.
+Outside work, I run a travel magazine about Daegu and build the online store for my family’s peach farm.
 
-[Blog (Korean)](https://socialofpeach.com) · [About (Korean)](https://socialofpeach.com/about)
+[Blog](https://socialofpeach.com/en) · [About](https://socialofpeach.com/en/about) · [Motion lab](https://socialofpeach.com/en/lab/motions)
 
-### How I work
+## 29 drafts and nothing to read
 
-- **Screens first.** I put early-stage requirements on screen quickly, then make decisions by actually using them.
-- **I see things through, even solo.** By adopting LLM and AI automation tools early, I've taken several services from design to infrastructure setup on my own.
-- **I build the company's core.** I built ordering, HR, security and AI systems in-house, cutting infrastructure costs and tightening security.
+The first version of [**Taste of Daegu**](https://tasteofdaegu.com/en) had recommendations, notifications and a help desk. I hadn’t published a single article.
 
-### Stack
+For the second version, I started with **an editor for writing articles in Korean**. Two weeks later, the magazine went live. By the end of launch day, readers could browse 16 features in Korean, English, Japanese and Traditional Chinese.
 
-**Interface**<br>
-<img src="https://img.shields.io/badge/React-24262B?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/Vue.js-24262B?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js">
-<img src="https://img.shields.io/badge/TypeScript-24262B?style=flat-square&logo=typescript&logoColor=4A9EFF" alt="TypeScript">
-<img src="https://img.shields.io/badge/Next.js-24262B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js">
-<img src="https://img.shields.io/badge/Vite-24262B?style=flat-square&logo=vite&logoColor=A78BFA" alt="Vite">
-<img src="https://img.shields.io/badge/Tailwind_CSS-24262B?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS">
-<img src="https://img.shields.io/badge/D3.js-24262B?style=flat-square&logo=d3&logoColor=F9A03C" alt="D3.js">
-<img src="https://img.shields.io/badge/WebRTC-24262B?style=flat-square&logo=webrtc&logoColor=FFFFFF" alt="WebRTC">
+[How I rebuilt Taste of Daegu with Next.js, FastAPI and PostgreSQL](https://socialofpeach.com/en/posts/taste-of-daegu-from-idea-to-launch)
 
-**Server**<br>
-<img src="https://img.shields.io/badge/Python-24262B?style=flat-square&logo=python&logoColor=FFD43B" alt="Python">
-<img src="https://img.shields.io/badge/FastAPI-24262B?style=flat-square&logo=fastapi&logoColor=05C3A7" alt="FastAPI">
-<img src="https://img.shields.io/badge/Flask-24262B?style=flat-square&logo=flask&logoColor=FFFFFF" alt="Flask">
-<img src="https://img.shields.io/badge/Node.js-24262B?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
+## Try these in your browser
 
-**Data**<br>
-<img src="https://img.shields.io/badge/PostgreSQL-24262B?style=flat-square&logo=postgresql&logoColor=6FA3FF" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/MySQL-24262B?style=flat-square&logo=mysql&logoColor=00A6D6" alt="MySQL">
-<img src="https://img.shields.io/badge/Redis-24262B?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis">
+- [**Social of Peach Lab**](https://socialofpeach.com/en/lab) lets you compare animations and layouts, then copy an AI prompt describing the example you like.
+- [**flask-starter**](https://github.com/al8bright/flask-starter) is a Flask and PostgreSQL template with login and an admin dashboard. I used it to build the [demo site](https://flask.socialofpeach.com/en/demo), where you can post a notice and pin it without signing in.
 
-**AI & Infra**<br>
-<img src="https://img.shields.io/badge/Google_Cloud-24262B?style=flat-square&logo=googlecloud&logoColor=4285F4" alt="Google Cloud">
-<img src="https://img.shields.io/badge/Gemini-24262B?style=flat-square&logo=googlegemini&logoColor=A68BFF" alt="Gemini">
-<img src="https://img.shields.io/badge/Ubuntu-24262B?style=flat-square&logo=ubuntu&logoColor=E95420" alt="Ubuntu">
-<img src="https://img.shields.io/badge/Proxmox-24262B?style=flat-square&logo=proxmox&logoColor=E57000" alt="Proxmox">
-<img src="https://img.shields.io/badge/Nginx-24262B?style=flat-square&logo=nginx&logoColor=00C853" alt="Nginx">
-<img src="https://img.shields.io/badge/GitHub_Actions-24262B?style=flat-square&logo=githubactions&logoColor=4AA8FF" alt="GitHub Actions">
-<img src="https://img.shields.io/badge/Claude_Code-24262B?style=flat-square&logo=anthropic&logoColor=D97757" alt="Claude Code">
+## When AI agents agree
 
-### Built at work
+In [**hermes-slack**](https://github.com/al8bright/hermes-slack), I share the roles I designed for ten AI agents and how I connected Hermes Agent to Slack.
 
-| Project | What it does |
-|---|---|
-| **Org chart visualization** | Interactive view that makes a complex organization readable at a glance |
-| **Video calls & internal chat** | Real-time communication on in-house WebRTC and WebSocket modules, replacing a third-party solution |
-| **AI legal assistant** | Real-time Q&A (RAG) grounded in case law and legal data, built on Gemini and Vertex AI |
-| **SSO** | Single OAuth2 sign-on across the company's web services |
-| **Proxmox infrastructure** | Virtualized environment, Nginx Proxy Manager, server redundancy and backups |
+Four agents recommended a gradual move from Flask to FastAPI. Oscar, the designated skeptic, pointed out that none had checked the code or traffic. [The team put the migration on hold and approved a benchmark](https://github.com/al8bright/hermes-slack/blob/main/docs/02-kanban-workflow.md#견제가-실제로-작동했다).
 
-### Open source
+I also asked Claude, Codex and agy to review my blog twice each. I checked the findings myself and wrote up [what all six reviews flagged and what only Claude caught](https://socialofpeach.com/en/posts/claude-codex-agy-site-analysis).
 
-| Project | What it does |
-|---|---|
-| [**Social of Peach**](https://socialofpeach.com) | Personal dev blog (Korean). Posts, tags, comments, dark mode and SEO, all built from scratch |
-| [flask-starter](https://github.com/al8bright/flask-starter) | One command generates a Flask + PostgreSQL project with login, admin screens, notices, DB migrations and CI. [Project site](https://flask.socialofpeach.com/en/) |
-| [hermes-slack](https://github.com/al8bright/hermes-slack) | A virtual dev team of 10 AI agents with distinct roles, working on a Kanban board and talking in Slack |
-| [jamak_converter](https://github.com/al8bright/jamak_converter) | Desktop app that makes Korean subtitles (SRT / ASS / VTT) from Japanese anime and drama. Speech recognition and translation run on your local GPU, with optional cloud translation (Claude, Gemini and more) |
-| [video-converter](https://github.com/al8bright/video-converter) | Desktop video converter with NVIDIA CUDA / NVENC hardware acceleration |
-| [audio-converter](https://github.com/al8bright/audio-converter) | Desktop app that shrinks MP3 files by lowering the bitrate |
+## Desktop tools
+
+- [**btterm**](https://github.com/al8bright/btterm) · Enable Bash or Zsh integration in this SSH client and the SFTP pane follows you when you `cd` in the terminal.
+- [**jamak_converter**](https://github.com/al8bright/jamak_converter) · I’m building an app that creates Korean subtitles for Japanese videos. Speech recognition and translation run locally by default. Switching translation models reuses the cached transcript.
+- [**audio-converter**](https://github.com/al8bright/audio-converter) · Preview which files the app will convert or copy before a batch job. It supports MP3, M4A, OGG, FLAC and WAV.
+- [**video-converter**](https://github.com/al8bright/video-converter) · Convert videos to H.264 MP4 with NVIDIA CUDA and NVENC. The app falls back to the CPU if GPU acceleration fails.
+- [**utube-downloader**](https://github.com/al8bright/utube-downloader) · Search YouTube for music and download selected tracks in batches as MP3, FLAC or MP4.
+
+## Design decisions in private projects
+
+I built all three with Python and FastAPI on the server and React and TypeScript in the browser.
+
+- **Peach farm store** · Different varieties ripen at different times, so the store lets us set a separate shipping date for each parcel in an order.
+- **Self-service photo booth** · If the connection drops, the browser stores the photos and retries the upload when it reconnects. Guests scan a QR code to view their photos.
+- **AI work log** · If a summary includes a number missing from the original notes, the app moves that item to a review queue.
+
+## Systems I’ve built at work
+
+- **Collaboration** · I built an interactive org chart, WebRTC video calls, WebSocket chat and single sign-on across internal services.
+- **Legal research** · I used Gemini and Vertex AI to build a retrieval-augmented generation (RAG) assistant that answers questions with references to statutes and case law.
+- **Infrastructure** · I set up server redundancy and backups in a Proxmox virtualization environment.
 
 <details>
 <summary><b>Experience</b></summary>
