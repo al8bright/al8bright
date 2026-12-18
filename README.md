@@ -2,40 +2,41 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="커서가 Ethan을 쭉 드래그하면 옆에서 복숭아가 통통!" width="100%">
+  <img src="assets/hero-light.svg" alt="Ethan — 이름을 선택하는 커서와 그 움직임을 나타내는 베지에 곡선" width="100%">
 </picture>
 
-안녕하세요! 풀스택 개발자 **Ethan**이에요 👋
+**Ethan** · [소셜 오브 복숭아](https://socialofpeach.com/) · [모션 실험실](https://socialofpeach.com/lab/motions) · [프로필](https://socialofpeach.com/about)
 
-낮에는 임플란트 제조사에서 SW팀을 이끌고, 퇴근하면 또 뭘 만들어 볼까 궁리해요.
-
-🍑 가족은 복숭아를 키우고, 저는 복숭아 주문 페이지를 만들었어요.<br>
-제 개발 블로그 이름도 [**소셜 오브 복숭아**](https://socialofpeach.com/)예요.
-
-📍 대구에서 하루, 어디 갈까요? [**Taste of Daegu**](https://tasteofdaegu.com/)에 제가 추천하는 코스를 모았어요. [웹진을 두 번 만든 이야기](https://socialofpeach.com/posts/taste-of-daegu-from-idea-to-launch)도 썼고요.
-
-✨ **슥** 나타났다가 **통** 튀는 그 효과, 이름이 뭐더라?<br>
-[모션 실험실](https://socialofpeach.com/lab/motions)에서 동작을 골라 보세요. AI한테 설명할 문장까지 복사할 수 있어요.
+임플란트 제조사에서 SW팀을 이끌며 주문·인사 시스템을 설계하고 운영합니다.<br>
+Python과 TypeScript로 웹 서비스와 데스크톱 도구를 만듭니다.
 
 ---
 
-🛠️ **제가 쓰려고 만든 도구들**도 구경해 보세요.
+[**btterm**](https://github.com/al8bright/btterm) · SSH / SFTP<br>
+셸 통합을 켜면 Bash·Zsh가 `OSC 7`로 현재 경로를 알립니다. `cd`로 이동하면 SFTP 패널도 같은 디렉터리를 엽니다.
 
-- [**btterm**](https://github.com/al8bright/btterm) · 셸 통합을 켜고 터미널에서 `cd` 하면 SFTP 창도 쪼르르 따라와요.
-- [**flask-starter**](https://github.com/al8bright/flask-starter) · 새 프로젝트마다 로그인과 관리자 화면을 만들다 보니 Flask 템플릿이 됐어요. [로그인 없이 써 보기](https://flask.socialofpeach.com/demo)
-- [**jamak_converter**](https://github.com/al8bright/jamak_converter) · 일본어 영상에 쓸 한국어 자막을 내 PC에서 만드는 앱을 개발하고 있어요.
-- [음악 받기](https://github.com/al8bright/utube-downloader) · [오디오 변환](https://github.com/al8bright/audio-converter) · [영상 변환](https://github.com/al8bright/video-converter)
+[**flask-starter**](https://github.com/al8bright/flask-starter) · Flask / PostgreSQL · [데모](https://flask.socialofpeach.com/demo)<br>
+Jinja로 페이지를 렌더링하고 검색과 인라인 편집에는 htmx를 씁니다. Node.js 없이 CSS까지 빌드합니다.
 
-🤖 [hermes-slack](https://github.com/al8bright/hermes-slack)에서는 AI 열 명 중 한 명에게 반론을 맡겨 봤어요. [넷이 합의한 결론이 뒤집혔어요](https://github.com/al8bright/hermes-slack/blob/main/docs/02-kanban-workflow.md#견제가-실제로-작동했다).
+[**jamak_converter**](https://github.com/al8bright/jamak_converter) · Tauri / llama.cpp · 개발 중<br>
+일본어 영상에서 한국어 자막을 생성합니다. 번역 모델만 바꾸면 `faster-whisper`의 음성 인식 결과를 재사용합니다.
 
-[조금 더 긴 자기소개](https://socialofpeach.com/about) · [블로그 실험실](https://socialofpeach.com/lab) · [Claude, Codex, agy에게 제 블로그를 맡겨 봤어요](https://socialofpeach.com/posts/claude-codex-agy-site-analysis)
+[**hermes-slack**](https://github.com/al8bright/hermes-slack) · Hermes Agent / Slack<br>
+에이전트 10명의 역할과 작업 순서를 정의했습니다. [FastAPI 전환 검토](https://github.com/al8bright/hermes-slack/blob/main/docs/02-kanban-workflow.md#견제가-실제로-작동했다)는 병렬 검토 4건 → 반론 → 최종 결정 순으로 실행했습니다.
+
+[**Taste of Daegu**](https://tasteofdaegu.com/) · Next.js / FastAPI / PostgreSQL · [개발기](https://socialofpeach.com/posts/taste-of-daegu-from-idea-to-launch)<br>
+4개 언어로 발행하는 대구 여행 웹진입니다. Next.js 서버 컴포넌트에서 글을 조회하고 Server Actions로 편집 내용을 저장합니다.
+
+**Tauri / FFmpeg** · [오디오 일괄 변환](https://github.com/al8bright/audio-converter) · [NVENC 영상 변환](https://github.com/al8bright/video-converter) · [음악 다운로드](https://github.com/al8bright/utube-downloader)
+
+---
+
+[UI 레퍼런스](https://socialofpeach.com/lab) · [Claude, Codex, agy의 사이트 분석 결과 비교](https://socialofpeach.com/posts/claude-codex-agy-site-analysis) · [배너 생성 코드](https://github.com/al8bright/al8bright/blob/main/scripts/build_hero.py)
 
 <details>
-<summary><b>경력</b></summary>
+<summary>경력</summary>
 
-회사에서는 주문·인사 시스템을 설계하고 운영합니다. 조직도와 화상회의, 채팅, 통합 로그인, 법률 자료를 찾아 답하는 AI 도우미도 만들었습니다.
-
-개인 프로젝트에는 주로 Python, FastAPI, PostgreSQL, TypeScript, React, Next.js를 씁니다.
+사내에서 WebRTC 화상회의, WebSocket 채팅, 통합 인증, 법률 자료 기반 질의응답(RAG)을 구현했습니다.
 
 | 기간 | 회사 | 역할 |
 |---|---|---|

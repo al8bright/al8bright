@@ -48,44 +48,42 @@ def place(s, weight, size, left, top, tracking=0.0):
 
 
 THEMES = {
-    "light": dict(canvas="#F0EDFF", dot="#C5BDE6", frame="#FFFFFF", ink="#24203C",
-                  sel="#287AEE", red="#E6416C", sticky="#FFE88B", label="#645D83"),
-    "dark": dict(canvas="#201D34", dot="#494268", frame="#312D4D", ink="#FFFAF4",
-                 sel="#54ABFF", red="#EE527F", sticky="#FFDA82", label="#C6BDEB"),
+    "light": dict(canvas="#EEF2F8", dot="#C5CFDF", frame="#FFFFFF", ink="#131C30",
+                  sel="#1769E9", red="#DA465A", label="#465873"),
+    "dark": dict(canvas="#101621", dot="#2F3B50", frame="#1B2536", ink="#F1F6FF",
+                 sel="#62ACFF", red="#FF758A", label="#B4C2DB"),
 }
 
 W = 1200
 FX, FY, FW, PAD = 76, 80, 670, 80
 
 NAME = "Ethan"
+CONTROL_POINTS = (.3, .7, .3, 1)
+EASING = "cubic-bezier(" + ", ".join(map(str, CONTROL_POINTS)) + ")"
 
 
-def peach_note(paper):
-    caption, bounds, _ = place("ethan was right", "SemiBold", 26, 0, 224)
-    # The sticker and its shadow move separately when the peach lands.
+def easing_plot(c, height):
+    """Plot the cursor's timing function in SVG coordinates (positive y points down)."""
+    x1, y1, x2, y2 = CONTROL_POINTS
+    a, b, d, e = round(260*x1), round(168*(1-y1)), round(260*x2), round(168*(1-y2))
+    caption, bounds, _ = place(EASING, "Medium", 21, 0, 210)
+    grid = "".join(f"M{x} 0v168" for x in range(0, 261, 65))
+    grid += "".join(f"M0 {y}h260" for y in range(0, 169, 42))
     return f"""
-    <g transform="translate(854 67) rotate(6 132 132)">
-      <rect y="9" width="264" height="268" fill="#231533" opacity=".12"/>
-      <rect width="264" height="268" fill="{paper}"/>
-      <path d="M67 -13h132l-5 8 5 9-5 8 5 8H67l5-8-5-8 5-9Z" fill="#FF95AF" opacity=".85" transform="rotate(-10 132 0)"/>
-      <ellipse class="shadow" cx="132" cy="200" rx="65" ry="8" fill="#6A3926" opacity=".18"/>
-      <g class="peach" stroke="#49242F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M130 92Q122 65 138 49" fill="none"/>
-        <path d="M130 82Q144 35 196 51Q180 91 130 82Z" fill="#73D699"/>
-        <path d="M132 83Q147 68 164 64" fill="none" stroke-width="3"/>
-        <path d="M132 86C81 53 39 99 61 150Q77 183 132 200Q190 181 204 150C228 96 182 54 132 86Z" fill="#FF937D"/>
-        <path d="M132 86Q155 100 150 115" fill="none" stroke-width="4"/>
-        <path d="M76 113Q80 98 96 95" stroke="#FFD6AA" stroke-width="9" fill="none"/>
-        <g fill="#FC5D71" stroke="none">
-          <ellipse cx="91" cy="152" rx="13" ry="7"/><ellipse cx="173" cy="152" rx="13" ry="7"/>
+    <g transform="translate(794 {FY})">
+      <rect width="330" height="{height:.1f}" fill="{c['frame']}"/>
+      <g transform="translate(35 34)" fill="none">
+        <path d="{grid}" stroke="{c['dot']}"/>
+        <path d="M0 168L260 0" stroke="{c['label']}" stroke-dasharray="4 6" opacity=".5"/>
+        <g stroke="{c['red']}" stroke-width="2" fill="{c['frame']}">
+          <path d="M0 168L{a} {b}M260 0L{d} {e}"/>
+          <circle cx="{a}" cy="{b}" r="5"/><circle cx="{d}" cy="{e}" r="5"/>
         </g>
-        <path d="M101 132v9M159 133l10 6-10 3" stroke-width="7" fill="none"/>
-        <path d="M120 145q12 20 24 0" fill="none"/>
+        <path d="M0 168C{a} {b} {d} {e} 260 0" stroke="{c['sel']}" stroke-width="4"/>
+        <g class="time"><circle class="progress" r="7" stroke="{c['frame']}" stroke-width="2" fill="{c['sel']}"/></g>
+        <path d="{caption}" transform="translate({130 - bounds[2]/2:.1f} 0)" fill="{c['ink']}"/>
       </g>
-      <path d="{caption}" transform="translate({132 - bounds[2] / 2:.1f} 0)" fill="#49242F"/>
     </g>
-    <path d="M800 92q0 29 25 29-25 0-25 29 0-29-25-29 25 0 25-29Z" fill="#FF7198"/>
-    <path d="M1141 251q0 35 29 35-29 0-29 35 0-35-29-35 29 0 29-35Z" fill="#5CCEA1"/>
     """.strip()
 
 
@@ -137,23 +135,23 @@ def build(c):
 
     # one motion moment: cursor flies to the top-left corner, then drags the selection open
     dx0, dy0 = sx0 - sx1, sy0 - sy1
-    ease = "cubic-bezier(.3,.7,.3,1)"
     style = (
         "<style>"
-        f".cur{{animation:cur 2s {ease} .2s both}}"
-        f".sel{{transform-origin:{sx0:.1f}px {sy0:.1f}px;animation:sel 2s {ease} .2s both}}"
+        f".cur{{animation:cur 2s {EASING} .2s both}}"
+        f".sel{{transform-origin:{sx0:.1f}px {sy0:.1f}px;animation:sel 2s {EASING} .2s both}}"
         ".late{animation:fade .35s ease-out 2.1s both}"
         ".later{animation:fade .35s ease-out 2.45s both}"
         "@keyframes cur{0%{transform:translate(300px,210px);opacity:0}12%{opacity:1}"
         f"45%,52%{{transform:translate({dx0:.1f}px,{dy0:.1f}px)}}100%{{transform:none}}}}"
         "@keyframes sel{0%,52%{transform:scale(0);opacity:0}53%{opacity:1}100%{transform:none}}"
         "@keyframes fade{from{opacity:0}}"
-        ".peach,.shadow{transform-origin:132px 200px;animation:hop .85s 2s both}"
-        ".shadow{animation-name:shadow}"
-        "@keyframes hop{15%{transform:scale(1.08,.87)}45%{transform:translateY(-35px) rotate(-10deg)}"
-        "73%{transform:scale(1.06,.92)}88%{transform:translateY(-5px)}}"
-        "@keyframes shadow{45%{transform:scaleX(.65);opacity:.06}}"
-        "@media (prefers-reduced-motion:reduce){.cur,.sel,.late,.later,.peach,.shadow{animation:none}}"
+        # The drag occupies the last 48% of the 2s animation, after the initial .2s delay.
+        ".time{animation:time .96s linear 1.24s both}"
+        f".progress{{animation:progress .96s {EASING} 1.24s both}}"
+        "@keyframes time{from{transform:translateX(0)}to{transform:translateX(260px)}}"
+        "@keyframes progress{from{transform:translateY(168px)}to{transform:translateY(0)}}"
+        "@media (prefers-reduced-motion:reduce){.cur,.sel,.late,.later,.time,.progress{animation:none}"
+        ".time{transform:translateX(260px)}}"
         "</style>")
 
     return "\n".join([
@@ -167,7 +165,7 @@ def build(c):
         icon + f'<path d="{lab_d}" fill="{c["label"]}"/>',
         f'<rect x="{FX}" y="{FY}" width="{FW}" height="{fh:.1f}" fill="{c["frame"]}"/>',
         f'<path d="{name_d}" fill="{c["ink"]}"/>',
-        peach_note(c["sticky"]),
+        easing_plot(c, fh),
         f'<g class="later">{red}</g>',
         f'<rect class="sel" x="{sx0:.1f}" y="{sy0:.1f}" width="{sx1-sx0:.1f}" height="{sy1-sy0:.1f}" '
         f'fill="none" stroke="{c["sel"]}" stroke-width="2"/>',

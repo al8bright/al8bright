@@ -2,40 +2,41 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="A cursor selects Ethan and a little peach bounces beside his name." width="100%">
+  <img src="assets/hero-light.svg" alt="Ethan — cursor selection and its Bézier easing curve" width="100%">
 </picture>
 
-Hi! I’m **Ethan**, a full-stack developer who likes making things. 👋
+**Ethan** · [Social of Peach](https://socialofpeach.com/en) · [Motion lab](https://socialofpeach.com/en/lab/motions) · [Profile](https://socialofpeach.com/en/about)
 
-I lead the software team at a dental implant manufacturer. After hours, I’m usually tinkering with another idea.
-
-🍑 My family grows peaches. I built the page where people order them.<br>
-Even my blog is called [**Social of Peach**](https://socialofpeach.com/en).
-
-📍 Spending a day in Daegu? I put my favorite routes on [**Taste of Daegu**](https://tasteofdaegu.com/en). I also wrote about [why I built the magazine twice](https://socialofpeach.com/en/posts/taste-of-daegu-from-idea-to-launch).
-
-✨ You know that little **bounce** when something slides into view?<br>
-If you can picture a motion but can’t name it, try my [Motion Lab](https://socialofpeach.com/en/lab/motions). Pick an animation and copy a prompt that describes it.
+I lead the software team at a dental implant manufacturer, where I design and run ordering and HR systems.<br>
+I build web services and desktop tools primarily in Python and TypeScript.
 
 ---
 
-🛠️ **A few tools I built for myself**
+[**btterm**](https://github.com/al8bright/btterm) · SSH / SFTP<br>
+With shell integration enabled, Bash and Zsh report the current directory via `OSC 7`. The SFTP pane follows each `cd`.
 
-- [**btterm**](https://github.com/al8bright/btterm) · I got tired of finding the same folder twice. With shell integration on, the SFTP pane follows me when I `cd` in the terminal.
-- [**flask-starter**](https://github.com/al8bright/flask-starter) · I kept building login pages and admin dashboards, so I turned them into a Flask template. [Try it without signing in](https://flask.socialofpeach.com/en/demo)
-- [**jamak_converter**](https://github.com/al8bright/jamak_converter) · I’m building a desktop app that makes Korean subtitles for Japanese videos right on my PC.
-- I also made a [music downloader](https://github.com/al8bright/utube-downloader), an [audio converter](https://github.com/al8bright/audio-converter) and a [video converter](https://github.com/al8bright/video-converter).
+[**flask-starter**](https://github.com/al8bright/flask-starter) · Flask / PostgreSQL · [Demo](https://flask.socialofpeach.com/en/demo)<br>
+Jinja renders full pages. htmx handles search and inline edits. The CSS build runs without Node.js.
 
-🤖 Would ten AI agents on a team ever disagree? I gave one of them the job of playing devil’s advocate in [hermes-slack](https://github.com/al8bright/hermes-slack). [He changed the team’s mind](https://github.com/al8bright/hermes-slack/blob/main/docs/02-kanban-workflow.md#견제가-실제로-작동했다) after four agents had already agreed.
+[**jamak_converter**](https://github.com/al8bright/jamak_converter) · Tauri / faster-whisper / llama.cpp<br>
+A desktop app in development for generating Korean subtitles from Japanese audio. It caches transcripts so switching translation models skips speech recognition.
 
-[More about me](https://socialofpeach.com/en/about) · [The Lab](https://socialofpeach.com/en/lab) · [What Claude, Codex and agy found on my blog](https://socialofpeach.com/en/posts/claude-codex-agy-site-analysis)
+[**hermes-slack**](https://github.com/al8bright/hermes-slack) · Hermes Agent / Slack<br>
+Role definitions and task dependencies for ten agents. The [FastAPI migration review](https://github.com/al8bright/hermes-slack/blob/main/docs/02-kanban-workflow.md#견제가-실제로-작동했다) ran four assessments in parallel, then assigned separate agents to challenge the findings and make the final call.
+
+[**Taste of Daegu**](https://tasteofdaegu.com/en) · Next.js / FastAPI / PostgreSQL · [Build notes](https://socialofpeach.com/en/posts/taste-of-daegu-from-idea-to-launch)<br>
+A travel magazine published in four languages. Next.js Server Components fetch articles and Server Actions save edits.
+
+**Tauri / FFmpeg** · [Batch audio conversion](https://github.com/al8bright/audio-converter) · [NVENC video encoding](https://github.com/al8bright/video-converter) · [Music downloader](https://github.com/al8bright/utube-downloader)
+
+---
+
+[UI references](https://socialofpeach.com/en/lab) · [Site reviews by Claude, Codex and agy](https://socialofpeach.com/en/posts/claude-codex-agy-site-analysis) · [Banner source](https://github.com/al8bright/al8bright/blob/main/scripts/build_hero.py)
 
 <details>
-<summary><b>Experience</b></summary>
+<summary>Experience</summary>
 
-At work I design and run ordering and HR systems. I’ve also built an interactive org chart, video calls, chat, single sign-on and an AI assistant for legal research.
-
-My personal projects usually involve Python, FastAPI, PostgreSQL, TypeScript, React and Next.js.
+I built WebRTC video calls, WebSocket chat, single sign-on and a legal research assistant that uses retrieval-augmented generation (RAG).
 
 | Period | Company | Role |
 |---|---|---|
